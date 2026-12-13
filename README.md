@@ -1,7 +1,7 @@
 # 👋 Hello, I'm Godwin Ifeanyi Uche
 
 
-BSc (Hons) Cybersecurity graduate from [The Open University](https://www.open.ac.uk), based in Bern, Switzerland, focused on SOC operations, threat hunting, and network security. Here, you’ll find my hands-on cybersecurity projects covering SIEM log analysis, packet inspection, threat analysis, system hardening and so much more.
+BSc (Hons) Cybersecurity graduate from [The Open University](https://www.open.ac.uk), UK;  based in Bern, Switzerland since Feb 2022, focused on SOC operations, threat hunting, and network security. Here, you’ll find my hands-on cybersecurity projects covering SIEM log analysis, packet inspection, threat analysis, system hardening and so much more.
 
 <a href="https://www.linkedin.com/in/godwin-ifeanyi-uche/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
